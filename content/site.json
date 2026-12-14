@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Dr. Yogita Dhanesh Patil | Assistant Professor & HoD",
+    "description": "Teaching through Innovative Methods, Research Publication, Consultancy",
+    "footer": "Curriculam Vitale"
+  },
+  "theme": {
+    "primary": "#2ecc71",
+    "accent": "#27ae60",
+    "background": "dark",
+    "font": "elegant",
+    "layout": "split",
+    "rounded": true,
+    "effect3d": "globe",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. Yogita Dhanesh Patil",
+    "role": "Assistant Professor & Head of Department BBA",
+    "institution": "G. H. Raisoni Institute of Business Management, Jalgaon",
+    "tagline": "Personal and professional Strength lies in areas related to Research & Innovation, Statistics & Quantitative Techniques, Perspective Management, ERP & MIS, Innovation Management",
+    "photo": "/profile.jpg",
+    "email": "dr.yogitadpatil@gmail.com",
+    "phone": "9665904014",
+    "location": "19/A, Jeevan Nagar, Near Ramanand Nagar, Jalgaon",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/yogita-patil-3a379543/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?hl=en&user=cwsyIaaaAAAJ"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I am an Assistant Professor & Head of Department BBA at G. H. Raisoni Institute of Business Management, Jalgaon, since September 2010. My key responsibilities include Continuous Assessment Coordination, Timetable In-charge, Curriculum Designing, Implementation of OBE, Schedule and conduction of Examination, and Monitoring of Lecture Schedule and Cocurricular activities.",
+      "items": []
+    },
+    {
+      "id": "skills",
+      "type": "tags",
+      "title": "Skills",
+      "visible": true,
+      "body": "",
+      "items": [
+        "SPSS",
+        "HR Analytics",
+        "Data Visualization",
+        "Advance Excel",
+        "MS-Office",
+        "C++",
+        "Google Data Studio"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor & Head of Department BBA",
+          "subtitle": "G. H. Raisoni Institute of Business Management, Jalgaon",
+          "period": "September 2010 – Till Date",
+          "description": "Key Responsibilities: Continuous Assessment Coordinator, Timetable In-charge, Curriculum Designing, Implementation of OBE, Schedule and conduction of Examination, Monitoring of Lecture Schedule and Cocurricular activities."
+        },
+        {
+          "title": "Project Associate",
+          "subtitle": "Knowledge Divine Information Technology, Ltd, Baner",
+          "period": "Feb. 2008 – Feb. 2009",
+          "description": "Preparation of SRS documents, Guidance, Monitoring the flow of project as per SRS, Review of Project."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. (Commerce and Management)",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "September 2021",
+          "description": "Topic – “A Comparative study of Talent Acquisition and Retention Strategies in Public and Private Sector Banks across Jalgaon”."
+        },
+        {
+          "title": "MBA (HRM & Systems)",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "April 2012",
+          "description": "67.34 percentage."
+        },
+        {
+          "title": "MCM (Master’s in Computer Management)",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+          "period": "",
+          "description": "68.92 percentage."
+        },
+        {
+          "title": "C-DAC (Diploma in Advance Computing)",
+          "subtitle": "Knowledge divine information technology, Pune",
+          "period": "",
+          "description": "64.73"
+        },
+        {
+          "title": "Ph.D. Research Scholar Supervisor",
+          "subtitle": "Kavayitri Bahinabai Chaudhari North Maharashtra University under Commerce & Management",
+          "period": "",
+          "description": "Recognized research supervisor."
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "“A Study of Perception of Students towards Present MBA Curriculum with Respect to Being Future Managers and Future Businessmen”",
+          "subtitle": "IMS College, Ahmadnagar, ISSN 0976-1845",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "“CRM applied in Educational Institutes for student satisfaction & retention - A Survey of Private Educational Classes in Jalgaon City”",
+          "subtitle": "Yogita Patil & Prashant Deshmukh, G. H. Raisoni Institute of Information Technology, Nagpur, ISSN No-2250-0596, 2013-14",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "“The Process of Female Beedi worker & Labour Welfare- A case Study of Maharashtra State.”",
+          "subtitle": "Deepak Sharma & Yogita Patil, International journal Research on Current Reality and Emerging Trends in Global Management Practices. (ISSN 0976-1845) on 11-13 Jan 2013 at IMScollage, Ahmednagar.",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "“An Analytical Study of Role of Compensation & Exit Interview on Employee Retention in Plastic Manufacturing Industry in Jalgaon District”",
+          "subtitle": "Deepak Sharma & Yogita Patil, International journal on Human Resource Management at DMIETR, Wardha. ISSN: 2277 8667 Vol- 1, (e-journal), page no. 6-10.",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "“A Descriptive Study on Socio-Economic Pattern of Organised and Unorganized Workforce in Vidarbha Region”",
+          "subtitle": "published in UGC Care List “International Journal of Research in Engineering, IT and Social Sciences (IJREISS), ISSN-2250-0588 (Online), Volume-9, Special Issue, 6th National Conference On Technology & Innovation: Disrupting Businesses, Transforming Market; G.H. Raisoni Institute Of Business Management Jalgaon, India, March 2019, page 67-72; Impact Factor (SJIF) – 2018: 6.565, UGC Approval No.-42301",
+          "year": "",
+          "link": ""
+        },
+        {
+          "title": "“An Empirical study of factors affecting employee retention in Private Banking Sector of Jalgaon District”",
+          "subtitle": "published in IJCRT Entrepreneurship, Innovation & Economic Growth in Digital Era, ISSN-",
+          "year": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "research-publications",
+      "type": "text",
+      "title": "Research & Publications",
+      "visible": true,
+      "body": "Patent is published on 04/11/2022 in the official journal of the Patent Office, India with Application No.202241061066 A. Title of the Invention: Systematic Framework for Embedding the Concept of Augmented Reality into Digital Marketing and Monitoring Its Benefits.\n\nPatent is published on 16/06/2023 in the official Journal of the Patent Office, India with Application No. 202321032225 A. Title of the Invention: A Methodology for the statistical and quantitative analysis of resources shortages to be identified in small and medium enterprises incorporates Entrepreneurship.\n\nCopyrights:\n1. Copyright is published on 06/07/2022 in the Office of the “Conceptual Framework for Talent Acquisition & Retention Management”\n2. Copyright is published on 06/07/2022 in the Office of the “Impact of Watching Cartoons Programs on Children Behavior from The Perspective of Parents”\n3. Copyright is published on 06/07/2022 in the Office of the “Work Life Balance During Covid-19-A Case Study of Working Women in The Education Sector”\n4. Copyright is published on 06/07/2022 in the Office of the “Impact of Stress on The Physical Land Mental Health of The Working Women”\n\nCases Developed:\n1) Case is developed in 3-day case writing workshop organized on 15th - 17th September 2022 published in AIMS International Journal on the title, “Managing the Spirit- The strategic way”\n2) Case is developed in 3-day case writing workshop organized on 9th-11th March 2023 published in AIMS International Journal on the title, “Dealing and healing the workforce”\n3) Case is developed in 3-day case writing workshop organized on 23rd – 25th June 2023 published in AIMS International Journal on the title, “Mothers Kitchen: Pathway to empower Mom-Preneurs”\n4) Case is developed in 3-day case writing workshop organized on 15th - 17th September 2022 published in AIMS International Journal on the title, “Change ”",
+      "items": []
+    },
+    {
+      "id": "phd-students",
+      "type": "list",
+      "title": "PhD Students Guided",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Mrs. Kavita Patil",
+          "subtitle": "An Analytical study of job stress and satisfaction among medical representative in the region of North Maharashtra.",
+          "year": "Ongoing",
+          "link": ""
+        },
+        {
+          "title": "Mrs. Kalyani Neve",
+          "subtitle": "Sustainable Practices in Engineering and Management Institutions to Enhance the Quality of Education in the View of NEP 2020 in the Region of North Maharashtra.",
+          "year": "Ongoing",
+          "link": ""
+        },
+        {
+          "title": "Mrs. Priya Tekwani",
+          "subtitle": "The interplay of financial literacy, capability & autonomy in financial decision making and wellbeing: A study of working women in the region of North Maharashtra.",
+          "year": "Ongoing",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
