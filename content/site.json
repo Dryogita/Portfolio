@@ -5,9 +5,9 @@
     "footer": "Curriculam Vitale"
   },
   "theme": {
-    "primary": "#2ecc71",
-    "accent": "#27ae60",
-    "background": "dark",
+    "primary": "#1d4ed8",
+    "accent": "#f59e0b",
+    "background": "light",
     "font": "elegant",
     "layout": "split",
     "rounded": true,
