@@ -174,8 +174,8 @@ img {
   background: var(--card);
 }
 .avatar {
-  width: 300px;
-  height: 300px;
+  width: 500px;
+  height: 500px;
   border-radius: 50%;
   object-fit: cover;
   border: 6px solid var(--card);
@@ -438,6 +438,13 @@ img {
 }
 
 /* Small screens */
+@media (min-width: 721px) and (max-width: 959px) {
+  .avatar {
+    width: 320px;
+    height: 320px;
+  }
+}
+
 @media (max-width: 720px) {
   .hero {
     padding: 44px 0 36px;
