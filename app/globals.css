@@ -51,6 +51,11 @@ img {
   --line: #262d3b;
   --card: #18202c;
 }
+.site h1,
+.site h2,
+.site h3 {
+  color: #4b2e20;
+}
 .site.square {
   --radius: 0px;
 }
