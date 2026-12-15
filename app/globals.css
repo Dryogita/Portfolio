@@ -174,8 +174,8 @@ img {
   background: var(--card);
 }
 .avatar {
-  width: 220px;
-  height: 220px;
+  width: 300px;
+  height: 300px;
   border-radius: 50%;
   object-fit: cover;
   border: 6px solid var(--card);
@@ -419,8 +419,8 @@ img {
     order: -1;
   }
   .layout-split .avatar {
-    width: 150px;
-    height: 150px;
+    width: 220px;
+    height: 220px;
   }
   .layout-split .avatar-initials {
     font-size: 3rem;
@@ -449,8 +449,8 @@ img {
     order: -1;
   }
   .avatar {
-    width: 140px;
-    height: 140px;
+    width: 200px;
+    height: 200px;
   }
   .avatar-initials {
     font-size: 2.8rem;
