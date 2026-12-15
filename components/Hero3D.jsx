@@ -5,6 +5,7 @@
 //                                                   components use); put its URL in theme "spline":
 //                                                   https://prod.spline.design/<id>/scene.splinecode
 //                                                   or https://my.spline.design/<name>
+// The "island" hero is rendered by Site.jsx with a local illustration rather than this component.
 // three.js and the Spline runtime are only downloaded when the effect is used.
 import { useEffect, useRef } from "react";
 

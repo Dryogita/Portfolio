@@ -50,9 +50,9 @@ Installed packages you can use: `react`, `next`, `three`, `@splinetool/runtime`,
 - **Section types you can use:** `text`, `tags`, `timeline`, `cards`, `list`, `stats`, `contact`.
 - **Theme:** `layout` can be `classic`, `centered` or `split`; `background` can be `light` or `dark`;
   `font` can be `modern`, `classic`, `elegant` or `mono`.
-- **3D header:** `effect3d` can be `none`, `particles`, `globe`, `waves` or `shapes` (an animated
-  three.js background in your colours), or `spline` to show a 3D scene from spline.design (the kind
-  used by 21st.dev 3D components): put the scene URL in `"spline"`, for example
+- **Hero scene:** `effect3d` can be `island` (a full-screen illustrated academic landscape), `none`,
+  `particles`, `globe`, `waves` or `shapes` (an animated three.js background in your colours), or
+  `spline` to show a 3D scene from spline.design: put its URL in `"spline"`, for example
   `https://prod.spline.design/<id>/scene.splinecode` or `https://my.spline.design/<name>`.
 
 ## Run it on your laptop (optional)

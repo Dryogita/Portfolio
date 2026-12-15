@@ -55,7 +55,8 @@ function Avatar({ p }) {
 
 function Hero({ p, t }) {
   const effect = ["particles", "globe", "waves", "shapes", "spline"].includes(t.effect3d) ? t.effect3d : "none";
-  const cls = "hero" + (effect !== "none" ? " hero-3d" : "") + (effect === "spline" ? " hero-spline" : "");
+  const island = t.effect3d === "island";
+  const cls = "hero" + (effect !== "none" ? " hero-3d" : "") + (effect === "spline" ? " hero-spline" : "") + (island ? " hero-island" : "");
   return (
     <section className={cls} id="top">
       {effect !== "none" && (
@@ -224,6 +225,7 @@ export default function Site({ data }) {
   };
   const cls = [
     "site",
+    t.effect3d === "island" ? "landscape-portfolio" : "",
     t.background === "dark" ? "theme-dark" : "theme-light",
     "layout-" + (["classic", "centered", "split"].includes(t.layout) ? t.layout : "classic"),
     t.rounded === false ? "square" : "",
